@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - WordQuest English</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 24px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      color: #111827;
+      font-size: 28px;
+    }
+    h2 {
+      color: #1e3a8a;
+      font-size: 20px;
+      margin-top: 28px;
+    }
+    p, li {
+      font-size: 16px;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    .meta {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy for WordQuest English</h1>
+    <div class="meta">Last updated: December 5, 2026</div>
+
+    <p>
+      WordQuest English ("we", "our", or "us") is committed to protecting the privacy and safety of our users,
+      including children and families. This Privacy Policy explains how information is handled when you use the
+      WordQuest English mobile application (the "App").
+    </p>
+
+    <h2>1. Information We Collect and How It Is Used</h2>
+    <ul>
+      <li>
+        <strong>Learning Progress &amp; Preferences:</strong> Information such as completed levels, stars, gems,
+        daily streaks, mastered words, selected themes, and helper hint language preferences may be stored locally
+        on your device (and/or synced if cloud sync is enabled) so your learning progress works smoothly.
+      </li>
+      <li>
+        <strong>Audio &amp; Voice Playback:</strong> The App plays English pronunciation and phonics audio for words,
+        verbs, and sentences. It does not record or store your voice.
+      </li>
+      <li>
+        <strong>Support &amp; Communications:</strong> If you contact us directly via email for support, we use your
+        contact details solely to respond to your inquiry.
+      </li>
+    </ul>
+
+    <h2>2. Third-Party Services &amp; SDKs</h2>
+    <p>
+      If the App integrates third-party services (such as analytics, crash reporting, cloud storage, or advertising),
+      those services may process limited technical or device data in accordance with their own privacy policies and
+      applicable store policies. Update this section to match any active third-party services included in your App build.
+    </p>
+
+    <h2>3. Children's Privacy (Ages 5–12)</h2>
+    <p>
+      WordQuest English is designed to be family-friendly and suitable for young learners (ages 5–12). We do not
+      knowingly collect personal information from children in violation of applicable child privacy laws (such as
+      COPPA or Google Play Families policies). Parents or guardians who believe a child has shared personal
+      information with us may contact us to request deletion.
+    </p>
+
+    <h2>4. Data Retention &amp; Security</h2>
+    <p>
+      Progress and settings stored locally remain on the device until cleared or uninstalled. Reasonable administrative
+      and technical measures are used to protect data handled by the App, though no method of electronic storage or
+      transmission is 100% secure.
+    </p>
+
+    <h2>5. Your Choices &amp; Rights</h2>
+    <p>
+      You can change app settings, themes, and helper hint languages inside the App, or clear app data and uninstall
+      the App from your device at any time.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated
+      "Last updated" date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have questions or requests regarding this Privacy Policy for WordQuest English, please contact us:
+    </p>
+    <ul>
+      <li><strong>Developer / Brand Name:</strong> [Insert Developer or Brand Name]</li>
+      <li><strong>Email:</strong> [Insert Support Email Address]</li>
+    </ul>
+  </div>
+</body>
+</html>
